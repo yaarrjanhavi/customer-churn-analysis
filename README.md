@@ -4,7 +4,7 @@ Customer churn prediction and analysis for a telecom dataset using Python, machi
 
 ## Project Overview
 
-This project predicts whether a telecom customer is likely to **churn** based on demographic, geographic, and service-related features such as tenure, contract type, internet service, and total revenue. It follows a complete data science workflow: data preprocessing, exploratory data analysis (EDA), model training, evaluation, and deployment as an interactive web app. [file:1]
+This project predicts whether a telecom customer is likely to **churn** based on demographic, geographic, and service-related features such as tenure, contract type, internet service, and total revenue. It follows a complete data science workflow: data preprocessing, exploratory data analysis (EDA), model training, evaluation, and deployment as an interactive web app. 
 
 ## Features
 
@@ -34,7 +34,7 @@ customer-churn-project/
 
 - Python 3.x
 - pandas, NumPy, matplotlib, seaborn
-- scikit-learn (classification, pipelines) [file:1]
+- scikit-learn (classification, pipelines) 
 - Streamlit (web app UI)
 
 ## Getting Started
@@ -66,7 +66,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/churn_analysis.ipynb
 ```
 
-The notebook walks through preprocessing, EDA, model training, and saving the trained pipeline to `models/churn_model_pipeline.pkl`. [file:1]
+The notebook walks through preprocessing, EDA, model training, and saving the trained pipeline to `models/churn_model_pipeline.pkl`. 
 
 ### 5. Run the Streamlit app
 ```
@@ -81,8 +81,7 @@ The current version uses a `RandomForestClassifier` inside a `scikit-learn` `Pip
 
 - Standard scaling for numeric features.
 - One-hot encoding for categorical features.
-- Random forest for classification. [file:1]
-
+- Random forest for classification. 
 Evaluation is reported with accuracy, precision, recall, F1-score, and a confusion matrix.
 
 ## Possible Improvements
@@ -90,7 +89,7 @@ Evaluation is reported with accuracy, precision, recall, F1-score, and a confusi
 - Hyperparameter tuning (GridSearchCV/RandomizedSearchCV).
 - Additional models (XGBoost, Gradient Boosting) for comparison.
 - Better handling of class imbalance and calibration of predicted probabilities.
-- More detailed business recommendations based on EDA and feature importance. [file:1]
+- More detailed business recommendations based on EDA and feature importance. 
 
 ## License
 
